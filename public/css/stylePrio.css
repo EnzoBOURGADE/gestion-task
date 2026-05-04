@@ -1,0 +1,47 @@
+.cardPrioOne {
+    background-color: #e8ffe8;
+}
+.cardPrioOne .card-header {
+    background-color: #92e794;
+}
+
+
+.cardPrioTwo {
+    background-color: #e8f9ff;
+}
+.cardPrioTwo .card-header {
+    background-color: #46d2ff;
+}
+
+
+.cardPrioThree {
+    background-color: #fffaee;
+}
+.cardPrioThree .card-header {
+    background-color: #ffda46;
+}
+
+
+.cardPrioFour {
+    background-color: #ffe5e5;
+}
+.cardPrioFour .card-header {
+    background-color: #ff4646;
+}
+
+
+.cardPrioFive {
+    background-color: #f1e4ff;
+}
+.cardPrioFive .card-header {
+    background-color: #ab47ff;
+}
+
+
+.cardPrioSix {
+    background-color: #b5b5b5;
+}
+.cardPrioSix .card-header {
+    color: white;
+    background-color: #000000;
+}

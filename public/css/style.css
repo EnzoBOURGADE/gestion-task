@@ -1,0 +1,26 @@
+* {
+    margin : 0;
+    padding : 0;
+}
+
+p {
+    margin : 5px 0;
+}
+
+table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+th, td {
+    width: 20%;
+}
+
+.cardTask .card-header {
+    width: 100%;
+    text-align: center;
+}
+
+.line {
+    margin-bottom: 15px;
+}
